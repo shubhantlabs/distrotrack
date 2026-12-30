@@ -1,7 +1,7 @@
 {
-    "name": "shubhantlabs/logistics-management-system",
+    "name": "shubhantlabs/distrotrack",
     "type": "project",
-    "description": "Logistics Management System \u2014 distribution management system: Laravel API + dashboard for trucks, drivers, clients and distribution orders.",
+    "description": "DistroTrack \u2014 distribution management system: Laravel API + dashboard for trucks, drivers, clients and distribution orders.",
     "keywords": [
         "framework",
         "laravel"

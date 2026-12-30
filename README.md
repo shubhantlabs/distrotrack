@@ -1,4 +1,4 @@
-# 🚚 Logistics Management System
+# 🚚 DistroTrack
 
 **By Shubhant Labs** · Maintained by [Shubhant Labs](https://shubhantlabs.github.io)
 
@@ -56,8 +56,8 @@ Every file keeps its original name and folder — nothing is merged into one fil
 ## 🚀 Setup
 
 ```bash
-git clone https://github.com/shubhantlabs/logistics-management-system.git
-cd logistics-management-system
+git clone https://github.com/shubhantlabs/distrotrack.git
+cd distrotrack
 composer install
 cp .env.example .env
 php artisan key:generate
