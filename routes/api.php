@@ -46,7 +46,7 @@ Route::get('export',[distribution_headerController::class,'export']);
 Route::post('import',[distribution_headerController::class,'import']);
 
 Route::middleware(['auth:sanctum'])->group(function () {
-    Route::post('/logout', [UserController::class, 'logout']);
+    Route::post('/logout', [userController::class, 'logout']);
 });
 // Route::post('/logout',[userController::class,'logout']);
 

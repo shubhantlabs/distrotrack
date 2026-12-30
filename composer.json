@@ -1,7 +1,7 @@
 {
-    "name": "shubhantlabs/distribution-management-system",
+    "name": "shubhantlabs/logistics-management-system",
     "type": "project",
-    "description": "Distribution Management System by Team Ingenious \u2014 Laravel API for trucks, drivers, clients and distribution orders.",
+    "description": "Logistics Management System \u2014 distribution management system: Laravel API + dashboard for trucks, drivers, clients and distribution orders.",
     "keywords": [
         "framework",
         "laravel"

@@ -1,8 +1,14 @@
-# 🚚 Distribution Management System
+# 🚚 Logistics Management System
 
-**By Team Ingenious** · Maintained by [Shubhant Labs](https://shubhantlabs.github.io)
+**By Shubhant Labs** · Maintained by [Shubhant Labs](https://shubhantlabs.github.io)
 
 A Laravel REST API for managing goods distribution operations — trucks, vehicle fleets, drivers, clients, cities and distribution orders, with Excel import/export, PDF generation and email notifications.
+
+## 🖥️ Dashboard
+
+Open `/` after `php artisan serve` — a complete dashboard for distribution
+orders, drivers, truck fleet and clients (status updates + new orders).
+Live demo: https://shubhantlabs.github.io/demo/logistics/
 
 ## ✨ Features
 
@@ -50,8 +56,8 @@ Every file keeps its original name and folder — nothing is merged into one fil
 ## 🚀 Setup
 
 ```bash
-git clone https://github.com/shubhantlabs/distribution-management-system.git
-cd distribution-management-system
+git clone https://github.com/shubhantlabs/logistics-management-system.git
+cd logistics-management-system
 composer install
 cp .env.example .env
 php artisan key:generate
@@ -87,4 +93,4 @@ Each resource supports the standard REST actions (list, create, view, update, de
 
 ---
 
-Built by **Team Ingenious** · Part of the [Shubhant Labs](https://github.com/shubhantlabs) portfolio.
+Built by **Shubhant Labs** · Part of the [Shubhant Labs](https://github.com/shubhantlabs) portfolio.
